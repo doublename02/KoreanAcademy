@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env*
+output/
+.playwright-cli/
+user-data/
+*progress*.json
+*.local
+# Local reference material
+/PROJECT_BRIEF.md
+/ProjectDocumentation.txt
+/AGENTS.md
